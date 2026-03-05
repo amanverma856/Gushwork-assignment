@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gushwork Assignment</title>
+    <meta
+      name="description"
+      content="Responsive landing page for the Gushwork assignment, featuring a sticky header and interactive image carousel with zoom."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Primary navigation / hero header -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="logo">Gushwork</a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+
+        <nav
+          class="main-nav"
+          aria-label="Primary navigation"
+          id="primary-navigation"
+        >
+          <ul class="nav-menu">
+            <li class="nav-menu__item">
+              <a href="#features" class="nav-menu__link">Features</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#gallery" class="nav-menu__link">Gallery</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#testimonials" class="nav-menu__link">Testimonials</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#contact" class="nav-menu__link">Contact</a>
+            </li>
+          </ul>
+        </nav>
+
+        <a href="#gallery" class="btn btn--primary header-cta">Get started</a>
+      </div>
+    </header>
+
+    <!-- Sticky header that appears after scrolling past the first fold -->
+    <header class="sticky-header" aria-label="Sticky header">
+      <div class="container sticky-header__inner">
+        <a href="#top" class="logo logo--small">Gushwork</a>
+        <nav class="sticky-header__nav" aria-label="Secondary navigation">
+          <ul class="sticky-header__menu">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Stories</a></li>
+          </ul>
+        </nav>
+        <a href="#contact" class="btn btn--primary btn--sm">Book a demo</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero / first fold -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="hero__eyebrow">Workflow automation for modern teams</p>
+            <h1 class="hero__heading" id="hero-heading">
+              Turn complex processes into simple flows.
+            </h1>
+            <p class="hero__subtitle">
+              Design, automate, and monitor your operations from a single
+              intuitive workspace. Built to scale with your business.
+            </p>
+            <div class="hero__actions">
+              <a href="#gallery" class="btn btn--primary hero__primary-cta"
+                >Explore product</a
+              >
+              <a href="#features" class="btn btn--ghost">View features</a>
+            </div>
+            <div class="hero__meta" aria-label="Key product highlights">
+              <div class="hero-stat">
+                <p class="hero-stat__label">Avg. time saved</p>
+                <p class="hero-stat__value">32%</p>
+              </div>
+              <div class="hero-stat">
+                <p class="hero-stat__label">Teams worldwide</p>
+                <p class="hero-stat__value">500+</p>
+              </div>
+              <div class="hero-stat">
+                <p class="hero-stat__label">Uptime</p>
+                <p class="hero-stat__value">99.9%</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <div class="hero-card hero-card--primary">
+              <div class="hero-card__header">
+                <span class="hero-card__title">Automation overview</span>
+                <span class="hero-card__pill">Live</span>
+              </div>
+              <div class="hero-card__body">
+                <div class="hero-card__metric">
+                  <span class="hero-card__metric-label">Active workflows</span>
+                  <span class="hero-card__metric-value">28</span>
+                </div>
+                <div class="hero-card__metric">
+                  <span class="hero-card__metric-label">Tasks today</span>
+                  <span class="hero-card__metric-value hero-card__metric-value--accent"
+                    >1,204</span
+                  >
+                </div>
+                <div class="hero-card__progress">
+                  <span>Capacity</span>
+                  <div class="hero-card__progress-bar">
+                    <span class="hero-card__progress-fill"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-card hero-card--secondary">
+              <div class="hero-card__row">
+                <span class="hero-card__chip">New run</span>
+                <span class="hero-card__chip hero-card__chip--outline"
+                  >Reports</span
+                >
+              </div>
+              <div class="hero-card__timeline">
+                <span class="hero-card__timeline-item hero-card__timeline-item--success"></span>
+                <span class="hero-card__timeline-item hero-card__timeline-item--warning"></span>
+                <span class="hero-card__timeline-item hero-card__timeline-item--muted"></span>
+                <span class="hero-card__timeline-item hero-card__timeline-item--success"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature grid -->
+      <section
+        class="section section--light"
+        id="features"
+        aria-labelledby="features-heading"
+      >
+        <div class="container">
+          <header class="section__header">
+            <p class="section__eyebrow">Why Gushwork</p>
+            <h2 class="section__title" id="features-heading">
+              Build flows that keep you in control.
+            </h2>
+            <p class="section__subtitle">
+              Connect data, teams, and tools in a single canvas. Every step is
+              transparent, auditable, and easy to optimize.
+            </p>
+          </header>
+
+          <div class="feature-grid" role="list">
+            <article class="feature-card" role="listitem">
+              <div class="feature-card__icon feature-card__icon--purple"></div>
+              <h3 class="feature-card__title">Visual workflow builder</h3>
+              <p class="feature-card__body">
+                Drag-and-drop steps, branch logic, and approvals without
+                writing a single line of code.
+              </p>
+            </article>
+
+            <article class="feature-card" role="listitem">
+              <div class="feature-card__icon feature-card__icon--blue"></div>
+              <h3 class="feature-card__title">Real-time monitoring</h3>
+              <p class="feature-card__body">
+                See every run as it happens. Identify bottlenecks before they
+                impact your teams.
+              </p>
+            </article>
+
+            <article class="feature-card" role="listitem">
+              <div class="feature-card__icon feature-card__icon--green"></div>
+              <h3 class="feature-card__title">Secure by design</h3>
+              <p class="feature-card__body">
+                Role-based access, audit trails, and encryption to keep your
+                workflows compliant.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Image carousel with hover zoom -->
+      <section
+        class="section section--dark carousel-section"
+        id="gallery"
+        aria-labelledby="gallery-heading"
+      >
+        <div class="container carousel-section__inner">
+          <header class="section__header section__header--on-dark">
+            <p class="section__eyebrow section__eyebrow--muted">
+              Product gallery
+            </p>
+            <h2 class="section__title section__title--on-dark" id="gallery-heading">
+              Explore key flows in action.
+            </h2>
+            <p class="section__subtitle section__subtitle--on-dark">
+              Hover over any card to see a zoomed preview of complex workflows.
+              Navigate between slides to view different use cases.
+            </p>
+          </header>
+
+          <div
+            class="carousel"
+            aria-roledescription="carousel"
+            aria-label="Workflow screens"
+          >
+            <button
+              class="carousel__control carousel__control--prev"
+              type="button"
+              aria-label="Previous slide"
+            >
+              &#10094;
+            </button>
+
+            <div class="carousel__viewport">
+              <ul class="carousel__track">
+                <li
+                  class="carousel__slide carousel__slide--active"
+                  data-slide-index="0"
+                >
+                  <figure class="carousel-item">
+                    <div class="carousel-item__image-wrapper">
+                      <img
+                        src="images/img1.jpg"
+                        alt="Dashboard showing workflow analytics"
+                        class="carousel-item__image"
+                      />
+                    </div>
+                    <figcaption class="carousel-item__caption">
+                      Centralized analytics for every workflow, updated in real
+                      time.
+                    </figcaption>
+                  </figure>
+                </li>
+
+                <li class="carousel__slide" data-slide-index="1">
+                  <figure class="carousel-item">
+                    <div class="carousel-item__image-wrapper">
+                      <img
+                        src="images/img2.jpg"
+                        alt="Kanban-style automation board"
+                        class="carousel-item__image"
+                      />
+                    </div>
+                    <figcaption class="carousel-item__caption">
+                      Visualize handoffs between teams with a Kanban-style
+                      automation board.
+                    </figcaption>
+                  </figure>
+                </li>
+
+                <li class="carousel__slide" data-slide-index="2">
+                  <figure class="carousel-item">
+                    <div class="carousel-item__image-wrapper">
+                      <img
+                        src="images/img3.jpg"
+                        alt="Workflow editor with branching conditions"
+                        class="carousel-item__image"
+                      />
+                    </div>
+                    <figcaption class="carousel-item__caption">
+                      Design complex branching logic with clear, readable
+                      conditions.
+                    </figcaption>
+                  </figure>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              class="carousel__control carousel__control--next"
+              type="button"
+              aria-label="Next slide"
+            >
+              &#10095;
+            </button>
+          </div>
+
+          <div class="carousel__dots" role="tablist" aria-label="Choose slide">
+            <button
+              class="carousel__dot carousel__dot--active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-label="Go to slide 1"
+              data-slide-to="0"
+            ></button>
+            <button
+              class="carousel__dot"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-label="Go to slide 2"
+              data-slide-to="1"
+            ></button>
+            <button
+              class="carousel__dot"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-label="Go to slide 3"
+              data-slide-to="2"
+            ></button>
+          </div>
+
+          <!-- Zoomed preview shown on hover; hidden on mobile -->
+          <aside
+            class="carousel-zoom"
+            aria-label="Zoomed image preview"
+            aria-hidden="true"
+          >
+            <div class="carousel-zoom__inner">
+              <img
+                src=""
+                alt=""
+                class="carousel-zoom__image"
+                loading="lazy"
+              />
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Testimonials / social proof -->
+      <section
+        class="section section--light"
+        id="testimonials"
+        aria-labelledby="testimonials-heading"
+      >
+        <div class="container">
+          <header class="section__header">
+            <p class="section__eyebrow">Teams that trust us</p>
+            <h2 class="section__title" id="testimonials-heading">
+              Built for high-performing operations teams.
+            </h2>
+            <p class="section__subtitle">
+              From early-stage startups to global enterprises, Gushwork powers
+              critical workflows every day.
+            </p>
+          </header>
+
+          <div class="testimonial">
+            <p class="testimonial__quote">
+              “We launched new workflows 3× faster and finally have visibility
+              into every step of our operations.”
+            </p>
+            <p class="testimonial__author">Alex Rivera</p>
+            <p class="testimonial__role">Head of Operations, Northwind</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Simple contact / footer CTA -->
+      <section
+        class="section section--dark section--cta"
+        id="contact"
+        aria-labelledby="contact-heading"
+      >
+        <div class="container section--cta__inner">
+          <div class="section--cta__content">
+            <h2 class="section__title section__title--on-dark" id="contact-heading">
+              Ready to design your next workflow?
+            </h2>
+            <p class="section__subtitle section__subtitle--on-dark">
+              Share your email and we’ll reach out with a tailored demo and
+              recommended flows for your team.
+            </p>
+          </div>
+
+          <form class="cta-form" novalidate>
+            <label class="sr-only" for="cta-email">Work email</label>
+            <input
+              id="cta-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              placeholder="you@company.com"
+              class="cta-form__input"
+            />
+            <button type="submit" class="btn btn--primary btn--full">
+              Request access
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__brand">Gushwork</p>
+        <p class="site-footer__meta">
+          &copy; <span id="js-year"></span> Gushwork. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
